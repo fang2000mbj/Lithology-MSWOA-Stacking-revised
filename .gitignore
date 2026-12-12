@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+build/
+dist/
+examples/output/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+*.zip
+*.rar
+*.7z
